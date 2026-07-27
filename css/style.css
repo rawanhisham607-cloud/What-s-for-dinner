@@ -1,0 +1,287 @@
+/* navigation bar */
+nav.my-navbar {
+    width: 100%;
+    background-color: #FFFFFF;
+    box-shadow: 0px 8px 10px -4px rgba(0, 0, 0, 0.3);
+}
+
+.nav-container {
+    width: 80%;
+    margin-inline: auto;
+    display: flex;
+    justify-content: space-between;
+}
+
+.my-left-nav {
+    width: 30%;
+    display: flex;
+}
+
+.nav-icon {
+    text-align: center;
+    width: 50px;
+    height: 50px;
+    padding-inline: 10px;
+    padding-top: 15px;
+    padding-bottom: 5px;
+    font-size: 20px;
+    border-radius: 50%;
+    margin-right: 20px;
+    margin-top: 10px;
+    background: linear-gradient(135deg, #e37a03 0%, #e35103 50%, #e32c03 100%);
+    color: white;
+}
+
+.nav-title {
+    font-size: 25px;
+    font-weight: 700;
+    margin-bottom: 0px;
+}
+
+.nav-p {
+    color: grey;
+    font-size: 14px;
+}
+
+.my-right-nav {
+    width: 15%;
+}
+
+.my-right-nav ul {
+    margin-left: 60%;
+
+}
+
+.person-nav-img img {
+    width: 100%;
+    object-fit: cover;
+}
+
+.person-nav-img {
+    overflow: hidden;
+    width: 20%;
+    border-radius: 50%;
+    border: #CAA77F solid 2px;
+}
+
+.nav-item .my-nav-item {
+    font-size: 18px;
+    color: rgb(95, 94, 94);
+    margin-right: 5px;
+    transition-duration: 0.3s;
+}
+
+.nav-item .my-nav-item:hover {
+    color: #F54900;
+}
+
+.pragraph {
+    display: none;
+    margin-bottom: 18px;
+    margin-left: 7px;
+    transition-duration: 0.3s;
+}
+
+.pragraph:hover {
+    color: #F54900;
+}
+
+/* end of nav */
+
+/* start main */
+/* Background & Root Colors */
+:root {
+    --bg-page: #fdf8ee;
+    --orange-primary: #ff4d24;
+    --orange-soft: #ffece8;
+    --easy-soft: #e2f9ee;
+    --easy-dark: #22c55e;
+    --american-soft: #eef2ff;
+    --american-dark: #6366f1;
+    --list-bg: #fffbf0;
+}
+
+.recipe-page-bg {
+    background-color: #FFFBEA;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+.recipe-main-card {
+    max-width: 1050px;
+    width: 100%;
+    border-radius: 28px;
+    background: #ffffff;
+}
+
+.recipe-img-container {
+    background-size: cover;
+    background-position: center;
+    min-height: 400px;
+    background-color: #eee;
+}
+
+.text-orange {
+    color: var(--orange-primary);
+}
+
+.text-primary-custom {
+    color: #3b82f6;
+}
+
+.bg-easy-soft {
+    background-color: var(--easy-soft);
+}
+
+.text-easy-dark {
+    color: var(--easy-dark);
+}
+
+.bg-american-soft {
+    background-color: var(--american-soft);
+}
+
+.text-american-dark {
+    color: var(--american-dark);
+}
+
+.btn-action-soft {
+    background-color: #fff3eb;
+    color: var(--orange-primary);
+    border: none;
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn-action-soft:hover {
+    background-color: #ffe4d3;
+    color: var(--orange-primary);
+}
+
+.recipe-title {
+    font-size: 2rem;
+    color: #1a1a1a;
+}
+
+.recipe-tabs {
+    border-bottom: 2px solid #f1f1f1;
+    width: 100%;
+}
+
+.recipe-tabs .nav-item {
+    width: 25%;
+}
+
+.recipe-tabs .nav-link {
+    border: none;
+    padding-bottom: 12px;
+    font-weight: 600;
+    font-size: 16px;
+    color: #1a1a1a;
+}
+
+.recipe-tabs .nav-link.active {
+    color: var(--orange-primary) !important;
+    border-bottom: 3px solid var(--orange-primary) !important;
+    background: transparent !important;
+}
+
+
+.ingredients-list-box {
+    background-color: var(--list-bg);
+}
+
+.step-num {
+    background-color: var(--orange-primary);
+    color: white;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.8rem;
+    font-weight: bold;
+    flex-shrink: 0;
+}
+
+.btn-orange-main {
+    background-color: var(--orange-primary);
+    border: none;
+    padding: 12px 24px;
+    transition: all 0.2s ease;
+}
+
+.btn-orange-main:hover {
+    background-color: #e03e17;
+}
+
+.ingredients-list-box::-webkit-scrollbar {
+    width: 5px;
+}
+
+.ingredients-list-box::-webkit-scrollbar-thumb {
+    background: #ffd6be;
+    border-radius: 10px;
+}
+
+.nutrition-card {
+    background-color: #f8f9fa;
+}
+
+.nutri-icon-box {
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.bg-orange-soft {
+    background-color: #fff2e8;
+}
+
+.bg-blue-soft {
+    background-color: #e8f2ff;
+}
+
+.bg-yellow-soft {
+    background-color: #fef9e7;
+}
+
+.bg-red-soft {
+    background-color: #ffeef0;
+}
+
+.bg-green-soft {
+    background-color: #eafaf1;
+}
+
+.bg-pink-soft {
+    background-color: #fdeef9;
+}
+
+.text-pink {
+    color: #d63384;
+}
+
+.prep-alert {
+    background-color: #FFF5F5;
+    border-left: 5px solid #E53E3E;
+    color: #C53030;
+    display: none;
+}
+
+.prep-alert .alert-icon {
+    color: #E53E3E;
+}
+
+.prep-alert .alert-title {
+    color: #8C1D1D;
+}
+
+.prep-alert .alert-desc {
+    color: #E53E3E;
+}
